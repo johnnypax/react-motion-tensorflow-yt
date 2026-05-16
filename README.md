@@ -8,7 +8,7 @@ Il progetto usa TensorFlow.js e il modello MoveNet per leggere il flusso webcam,
 
 Playlist YouTube del canale **Archety.dev - Giovanni Pace**:
 
-[Apri la playlist su YouTube](https://www.youtube.com/@archetydev/playlists)
+[Apri la playlist su YouTube](https://www.youtube.com/playlist?list=PLoZNHBEyxFQFmAZm3-vnU1v28VKcuQDQ5)
 
 ## Funzionalita
 

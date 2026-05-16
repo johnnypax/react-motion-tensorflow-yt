@@ -89,7 +89,7 @@ function App() {
           } : {
             width: VIDEO_WIDTH,
             height: VIDEO_HEIGHT,
-            facingMode: 'user'
+            // facingMode: 'user'
           },
         audio: false
       });
